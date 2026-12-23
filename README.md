@@ -37,7 +37,7 @@ The features most strongly correlated with `Calories`:
 | `Heart_Rate` | 0.898 |
 | `Body_Temp` | 0.825 |
 
-![Correlation heatmap](images/correlation_heatmap.png)
+![Correlation heatmap](correlation_heatmap.png)
 
 ## Results (test set)
 
@@ -50,7 +50,7 @@ The features most strongly correlated with `Calories`:
 
 The best parameters found by `GridSearchCV` (`n_estimators=100`, `max_depth=None`, `min_samples_split=2`) match the initial Random Forest, so tuning did not change its scores.
 
-![Actual vs. predicted calories](images/actual_vs_predicted.png)
+![Actual vs. predicted calories](actual_vs_predicted.png)
 
 ### Overfitting Check
 
@@ -63,7 +63,7 @@ The unrestricted Decision Tree fits the training data perfectly. Random Forest h
 
 ### Feature Importance (Random Forest)
 
-![Random Forest feature importance](images/feature_importance.png)
+![Random Forest feature importance](feature_importance.png)
 
 ## Limitations
 
