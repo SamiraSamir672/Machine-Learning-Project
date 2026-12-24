@@ -65,12 +65,6 @@ The unrestricted Decision Tree fits the training data perfectly. Random Forest h
 
 ![Random Forest feature importance](feature_importance.png)
 
-## Limitations
-
-- The training data covers ages 20–79 and workouts of 1–30 minutes. Predictions outside these ranges are unreliable, even though the app accepts wider inputs.
-- The results come from a single train/test split on one dataset.
-- This is an educational project, not a medical or fitness measurement tool.
-
 ## Tech Stack
 
 Python · pandas · NumPy · Matplotlib · Seaborn · scikit-learn · Gradio
